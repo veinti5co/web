@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo Minimalista</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="splash" class="splash">Cargando catálogo...</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" id="brand-name">TIENDA</a>
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#promos">Promos</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1 id="banner-title">Arte y diseño en cada detalle</h1>
+      <p id="banner-subtitle">Explora el catálogo y haz tu pedido directo por WhatsApp.</p>
+    </div>
+  </section>
+
+  <section id="promos" class="section container">
+    <h2>Promociones</h2>
+    <div id="promos-grid" class="promos-grid"></div>
+  </section>
+
+  <section id="catalogo" class="section container">
+    <div class="catalog-top">
+      <h2>Catálogo</h2>
+      <input type="search" id="search-input" placeholder="Buscar producto..." />
+    </div>
+    <div id="catalog-grid" class="catalog-grid"></div>
+  </section>
+
+  <div id="product-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-box">
+      <button id="close-modal" class="modal-close" aria-label="Cerrar">&times;</button>
+      <img id="modal-img" src="" alt="" />
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <p id="modal-price" class="price"></p>
+      <a id="modal-whatsapp" href="#" target="_blank" rel="noopener" class="btn">
+        Pedir por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <aside class="player">
+    <span id="track-title">Track 01 — Ambient Minimal</span>
+    <button id="toggle-play" class="btn-sm">Play / Pausa</button>
+    <button id="next-track" class="btn-sm">Siguiente</button>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <p id="footer-text">© 2026 — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+</body>
+</html>
